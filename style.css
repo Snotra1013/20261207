@@ -1,0 +1,19 @@
+html, body {
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background: #cdeaf6;
+}
+
+canvas {
+  display: block;
+}
+
+/* p5 提示層：疊在 three.js 畫面上方，且不擋住滑鼠事件 */
+#hud {
+  position: fixed;
+  left: 0;
+  top: 0;
+  z-index: 10;
+  pointer-events: none;
+}
